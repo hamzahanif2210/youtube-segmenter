@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "pages/api/download.ts": {
+      "maxDuration": 60,
+      "memory": 1024
+    },
+    "pages/api/export.ts": {
+      "maxDuration": 60,
+      "memory": 1024
+    }
+  }
+}
